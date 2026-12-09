@@ -1,0 +1,18 @@
+{
+  "name": "Lig 4",
+  "board": {
+    "rows": 6,
+    "columns": 7
+  },
+  "players": {
+    "count": 2,
+    "symbols": ["X", "O"]
+  },
+  "rules": {
+    "placement": "GRAVITY_COLUMN",
+    "winCondition": {
+      "type": "ALIGNMENT",
+      "length": 4
+    }
+  }
+}
